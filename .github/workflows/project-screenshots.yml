@@ -46,7 +46,8 @@ jobs:
             'es-blog': 'https://blog.edilsonsantos.co.za/',
             'es-journal': 'https://journal.edilsonsantos.co.za/',
             'es-developers': 'https://developers.edilsonsantos.co.za/',
-            'es-labs': 'https://labs.edilsonsantos.co.za/',
+            // es-labs is left out: Labs runs locally only (labs.edilsonsantos.local) and has no public
+            // site, so labs.edilsonsantos.co.za fails with an HTTPS error. Add it back once Labs is live.
           };
           (async () => {
             const browser = await chromium.launch();
